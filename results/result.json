@@ -1,0 +1,17 @@
+{
+ "name": "vlm_moondream2",
+ "group": "VLM_A",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, accuracy above chance",
+ "metric": "accuracy (synthetic Sort-of-CLEVR, 200 questions)",
+ "value": 0.71,
+ "chance": 0.35,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.058,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-23 13:23",
+ "notes": "Moondream2 (vikhyatk); weights vikhyatk/moondream2; shape 1.000, relation 0.420; parsable replies 196/200; seed 777"
+}
